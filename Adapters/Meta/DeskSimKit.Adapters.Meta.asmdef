@@ -1,0 +1,32 @@
+{
+    "name": "DeskSimKit.Adapters.Meta",
+    "rootNamespace": "DeskSimKit.Adapters.Meta",
+    "references": [
+        "DeskSimKit",
+        "Oculus.Interaction",
+        "Oculus.VR"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "DESKSIMKIT_META_ISDK",
+        "DESKSIMKIT_META_CORE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "",
+            "define": "DESKSIMKIT_META_ISDK"
+        },
+        {
+            "name": "com.meta.xr.sdk.core",
+            "expression": "",
+            "define": "DESKSIMKIT_META_CORE"
+        }
+    ],
+    "noEngineReferences": false
+}

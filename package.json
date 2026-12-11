@@ -1,0 +1,22 @@
+{
+  "name": "com.ram.desk-sim-kit",
+  "version": "1.0.0",
+  "displayName": "Desk Sim Kit",
+  "description": "Headset-free VR desktop simulator for Unity 6. Drives head and two tracked controllers from keyboard and mouse when no HMD is connected, feeding anchors, OVRInput, and Interaction SDK data sources. Runtime has zero SDK dependencies; optional Input System and Meta XR SDK adapters auto-enable when installed.",
+  "unity": "6000.0",
+  "keywords": [
+    "vr",
+    "xr",
+    "desktop",
+    "simulator",
+    "testing",
+    "input",
+    "meta",
+    "editor"
+  ],
+  "author": {
+    "name": "Ram"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}

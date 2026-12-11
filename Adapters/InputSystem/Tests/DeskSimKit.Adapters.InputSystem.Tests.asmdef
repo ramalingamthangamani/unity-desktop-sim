@@ -1,0 +1,33 @@
+{
+    "name": "DeskSimKit.Adapters.InputSystem.Tests",
+    "rootNamespace": "DeskSimKit.Adapters.InputSystem.Tests",
+    "references": [
+        "DeskSimKit",
+        "DeskSimKit.Adapters.InputSystem",
+        "Unity.InputSystem",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS",
+        "DESKSIMKIT_INPUT_SYSTEM"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "",
+            "define": "DESKSIMKIT_INPUT_SYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}
