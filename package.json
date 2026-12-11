@@ -15,8 +15,13 @@
     "editor"
   ],
   "author": {
-    "name": "Ram"
+    "name": "Ramalingam T",
+    "url": "https://github.com/ramalingamthangamani",
+    "email": "ramalingamthangamani2023@gmail.com"
   },
+  "documentationUrl": "https://github.com/ramalingamthangamani/unity-desktop-sim#readme",
+  "changelogUrl": "https://github.com/ramalingamthangamani/unity-desktop-sim/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/ramalingamthangamani/unity-desktop-sim/blob/main/LICENSE.md",
   "dependencies": {},
   "license": "MIT"
 }

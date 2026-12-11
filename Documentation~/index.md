@@ -1,5 +1,13 @@
 # Desk Sim Kit
 
+[![Unity 6](https://img.shields.io/badge/Unity-6000.0-000000?logo=unity&logoColor=white)](https://unity.com/releases/editor/archive)
+[![UPM](https://img.shields.io/badge/UPM-com.ram.desk--sim--kit-2563eb)](package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE.md)
+[![GitHub release](https://img.shields.io/github/v/release/ramalingamthangamani/unity-desktop-sim?label=release)](https://github.com/ramalingamthangamani/unity-desktop-sim/releases)
+
+> **Desktop Sim (Desk Sim Kit)** — test a VR project in the Unity editor with no headset, using keyboard and mouse as a simulated head and two tracked controllers.
+
+
 Test a VR project in the editor with **no headset connected**: the keyboard and mouse drive
 the head and both controllers, and the project cannot tell the difference.
 
@@ -11,7 +19,7 @@ SDK or input framework.
 Package Manager ▸ **Add package from git URL** (or **Add package from disk…** pointing at `package.json`), or add to `Packages/manifest.json`:
 
 ```json
-"com.ram.desk-sim-kit": "https://github.com/ramalingamthangamani/Desk-Sim-Kit.git#v1.0.0"
+"com.ram.desk-sim-kit": "https://github.com/ramalingamthangamani/unity-desktop-sim.git#v1.0.0"
 ```
 
 You can also copy the package folder into `Assets/` or export a `.unitypackage` via **Tools ▸ Desk Sim Kit ▸ Export Package…**.
@@ -181,3 +189,32 @@ boundary test in `Tests/` fails the build if the runtime ever names an SDK direc
 (key translation) and `DeskSimKit.Adapters.Meta.Tests` (`OVRInput` bridge, asked through the
 public `OVRInput` API). All EditMode. The splice into the Interaction SDK's data sources and
 the anchor writes need a running rig and are not covered by a test.
+
+---
+
+## Requirements
+
+- Unity **6000.0** (Unity 6) or newer
+- No headset required - that is the point
+- Input System and Meta XR SDK are optional - their adapters auto-enable when installed
+
+## Documentation
+
+- [Documentation~/index.md](Documentation~/index.md) - full package guide
+- [CHANGELOG.md](CHANGELOG.md) - release history
+- [LICENSE.md](LICENSE.md) - MIT license
+
+## Contributing
+
+Issues and pull requests are welcome. For larger changes, please open an issue first so the approach can be discussed.
+
+## Contributors
+
+Built and maintained with:
+
+- [Charan B](https://github.com/Charanbtech)
+- [Prabakaran R](https://github.com/praba-gits)
+
+## License
+
+MIT License — Copyright (c) 2026 VR Knee Surgery. See [LICENSE.md](LICENSE.md).
